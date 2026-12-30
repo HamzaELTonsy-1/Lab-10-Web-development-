@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log*
+.env
+.env.*
+!.env.example
+!.env.docker.example
+.git
+.gitignore
+coverage
+.DS_Store
+README*.md
+api_test_*.py
